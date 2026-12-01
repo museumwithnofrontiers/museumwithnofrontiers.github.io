@@ -65,6 +65,13 @@
       "repository": "https://github.com/museumwithnofrontiers/arts-in-dialogue"
     },
     {
+      "slug": "pilot-stations-of-the-levant",
+      "title": "Pilot: Stations of the Levant",
+      "kind": "exhibition",
+      "url": "https://museumwithnofrontiers.github.io/pilot-stations-of-the-levant/",
+      "repository": "https://github.com/museumwithnofrontiers/pilot-stations-of-the-levant"
+    },
+    {
       "slug": "the-hijaz-railway",
       "title": "The Hijaz Railway",
       "kind": "exhibition",
