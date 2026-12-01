@@ -72,6 +72,13 @@
       "repository": "https://github.com/museumwithnofrontiers/pilot-stations-of-the-levant"
     },
     {
+      "slug": "comics-library",
+      "title": "The Comics Library",
+      "kind": "exhibition",
+      "url": "https://museumwithnofrontiers.github.io/comics-library/",
+      "repository": "https://github.com/museumwithnofrontiers/comics-library"
+    },
+    {
       "slug": "the-hijaz-railway",
       "title": "The Hijaz Railway",
       "kind": "exhibition",
